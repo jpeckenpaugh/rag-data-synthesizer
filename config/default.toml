@@ -1,0 +1,12 @@
+# Default configuration for RAG Data Synthesizer
+
+[corpus]
+scenario_dir = "corpus"
+corpus_plan = "corpus/corpus.yml"
+staff_registry = "corpus/staff.yml"
+fact_ledger = "corpus/fact-ledger.yaml"
+
+[output]
+pdf_dir = "corpus/documents/pdf"
+document_index = "corpus/documents/README.md"
+rendering_report = "reports/rendering.json"

@@ -1,0 +1,9 @@
+services:
+  rag-data-synthesizer:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/app
+      - /app/.venv
+    command: ["uv", "run", "pytest", "-v"]
